@@ -1,0 +1,5 @@
+potato - 16uah
+sugar - 20uah
+orange - 15uah
+apple - 40uah
+lemon - 19uah
